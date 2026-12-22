@@ -67,6 +67,11 @@ variable "ssh_key_public" {
   type = string
 }
 
+variable "ssh_source_address_prefix" {
+  description = "Allowed source CIDR for SSH access"
+  type        = string
+}
+
 variable "storage_account_name_prefix" {
   type    = string
   default = "matetask"
